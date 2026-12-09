@@ -1,0 +1,104 @@
+{
+ "app": "DeepL Translate",
+ "domain": "deepl.com",
+ "appstore_id": "1552407475",
+ "page": "https://eddieatadapty.github.io/deepl-flow-rebuild/",
+ "wrapped": "https://eddieatadapty.github.io/deepl-flow-rebuild/wrapped.html",
+ "flows": [
+  {
+   "channel": "App Store listing",
+   "ad": "Translate with your camera",
+   "headline": "Translate with your camera",
+   "asks": "What will you point the camera at?",
+   "paywall_opens_on": "Individual, $104.99/Year preselected, “Save 16 %”",
+   "note": "a sign translated through the camera before any price"
+  },
+  {
+   "channel": "App Store listing",
+   "ad": "Translate your voice into text—and vice versa",
+   "headline": "Translate your voice into text—and vice versa",
+   "asks": "Who will you be talking to?",
+   "paywall_opens_on": "Individual, $104.99/Year preselected, after ★ 4.8 and two reviews",
+   "note": "“No data training” first, before the price"
+  },
+  {
+   "channel": "App Store listing",
+   "ad": "Perfect your writing with AI-powered text improvements",
+   "headline": "Perfect your writing with AI-powered text improvements",
+   "asks": "What do you write most?",
+   "paywall_opens_on": "Individual + Write, $209.99/Year preselected, “Save 27 %”",
+   "note": "their kind of text improved by DeepL Write first"
+  }
+ ],
+ "ads_note": "We found no DeepL app ads on Meta or Apple Ads (9 December 2026); the three flows follow the three jobs the App Store screenshots sell.",
+ "today": {
+  "text": "every install opens on the same empty translator (“Type, paste, or translate from the sources below”); saving asks for an account, and the plans sit under Settings → “Choose your plan” with nothing selected",
+  "source": "audit_frames"
+ },
+ "prices": {
+  "individual_monthly": "$10.49",
+  "individual_yearly": "$104.99",
+  "write_monthly": "$23.99",
+  "write_yearly": "$209.99",
+  "de": {
+   "individual_monthly": "8,99 €",
+   "individual_yearly": "89,99 €",
+   "write_monthly": "20,99 €",
+   "write_yearly": "185,99 €"
+  },
+  "trial": "none in the app (deepl.com offers 30 days free)",
+  "source": "US and German App Store In-App Purchases and the app’s “Choose your plan” screen (ScreensDesign), matched to plans through deepl.com/pro and DeepL’s Help Center, 9 December 2026"
+ },
+ "rebuild": "each job gets its own first launch: the listing’s promise, one question, a first win in that tool, your “Save it for later”, then the plans with the right year preselected",
+ "ideas": [
+  {
+   "n": 1,
+   "title": "Open on the job they installed for",
+   "screen": "Arrive",
+   "outcome": "CR to purchase +5–10%"
+  },
+  {
+   "n": 2,
+   "title": "Show your plans right after the first win",
+   "screen": "Save",
+   "outcome": "CR to purchase +10–20%"
+  },
+  {
+   "n": 3,
+   "title": "Preselect the year and say what it saves",
+   "screen": "Paywall",
+   "outcome": "ARPU +5–15%"
+  },
+  {
+   "n": 4,
+   "title": "Open Write fans on Individual + Write",
+   "screen": "Paywall",
+   "outcome": "ARPU +5–10%"
+  },
+  {
+   "n": 5,
+   "title": "Lead the paywall with what Pro covers",
+   "screen": "Paywall",
+   "outcome": "CR to purchase +3–8%"
+  }
+ ],
+ "outcome": {
+  "purchases": "+10–20%",
+  "arpu": "+5–15%"
+ },
+ "reviews": {
+  "storefront": "DE",
+  "period": "1 Dec 2025 – 1 Dec 2026",
+  "written": 141,
+  "call_it_the_best_translator": 20,
+  "praise_precise_natural_translations": 16,
+  "use_it_to_travel_work_study_write": 7,
+  "ask_for_more_languages": 4,
+  "ask_for_a_new_feature": 8
+ },
+ "languages": [
+  "EN",
+  "DE"
+ ],
+ "url": "https://eddieatadapty.github.io/deepl-flow-rebuild/"
+}
